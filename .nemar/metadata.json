@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LittlePrince_MEG_French_Read_Pallier2025",
-  "description": "This dataset comprises magnetoencephalography (MEG) recordings from 50 healthy French-speaking adults reading the French text of *Le Petit Prince* presented via rapid serial visual presentation (RSVP). Each participant completed 9 experimental runs while MEG, electrooculogram, and electrocardiogram signals were continuously recorded at 1000 Hz. High-resolution anatomical MRI scans were acquired for each participant to enable source localization and cortical surface reconstruction.",
-  "methods_description": "MEG data were recorded using a whole-head Elekta Neuromag TRIUX system (102 magnetometers, 204 planar gradiometers) at 1000 Hz sampling rate with online filtering (0.1–330 Hz). Words were presented individually in white font on black background for 225 ms with 50 ms inter-word intervals and 500 ms sentence-final pauses. Participants viewed stimuli from 100 cm distance while maintaining fixation. Vertical and horizontal EOG and ECG were recorded bipolarly. High-resolution T1-weighted anatomical MRI scans were acquired on a 3T Siemens Magnetom Prisma using MPRAGE sequence for coregistration and source analysis.",
+  "description": "Magnetoencephalography (MEG) recordings from 50 healthy native French-speaking adults reading the French text of Le Petit Prince using a rapid serial visual presentation paradigm. The text was split into nine runs of about 8 minutes each. The dataset includes T1-weighted anatomical MRI, FreeSurfer reconstructions, and preprocessed MEG derivatives. It is intended for studying the neural basis of naturalistic reading and language comprehension.",
+  "methods_description": "MEG was recorded with a whole-head Elekta Neuromag TRIUX system (102 magnetometers, 204 planar gradiometers) at 1000 Hz, with EOG and ECG recorded simultaneously. Words were shown one at a time for 225 ms with a 50 ms inter-word interval, and a 500 ms pause at the end of each sentence. T1-weighted MPRAGE anatomical scans were acquired on a 3T Siemens Prisma scanner.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,27 +16,27 @@
   },
   "keywords": [
     {
-      "term": "MEG"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
+      "term": "MEG"
+    },
+    {
       "term": "reading"
+    },
+    {
+      "term": "naturalistic language"
     },
     {
       "term": "rapid serial visual presentation"
     },
     {
-      "term": "language processing"
+      "term": "French"
     },
     {
-      "term": "brain imaging"
-    },
-    {
-      "term": "source localization"
+      "term": "Le Petit Prince"
     }
   ],
   "related_identifiers": [
@@ -46,14 +46,9 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on007524",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.1038/s41467-025-65499-0",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1038/sdata.2018.110",
@@ -64,6 +59,11 @@
       "identifier": "10.18112/openneuro.ds007524.v1.1.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on007524",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,7 +73,7 @@
     "anat"
   ],
   "sizes": [
-    "321.6 GB (545 files)"
+    "299 GB (545 files)"
   ],
   "formats": [
     ".TextGrid",
